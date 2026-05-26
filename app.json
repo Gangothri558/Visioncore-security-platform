@@ -1,0 +1,15 @@
+{
+  "name": "VisionCore Security Platform",
+  "version": "1.0.0",
+  "description": "AI-powered cybersecurity platform for phishing detection, threat monitoring, and system security analysis.",
+  "author": "Your Name",
+  "platform": "Web Application",
+  "technology": ["AI", "Machine Learning", "Cybersecurity"],
+  "features": [
+    "Phishing Detection",
+    "Threat Monitoring",
+    "Security Alerts",
+    "User Activity Analysis"
+  ],
+  "status": "Development"
+=pl,
